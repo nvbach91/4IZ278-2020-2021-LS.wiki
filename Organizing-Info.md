@@ -2,9 +2,14 @@
 - viz [https://insis.vse.cz/auth/lide/clovek.pl?id=115569](https://insis.vse.cz/auth/lide/clovek.pl?id=115569) 
 - pátek 9:15 - 10:45 v NB413 nebo on-line
 
-## Komunikační kanál
-- hlavně přes e-mail nguv03@vse.cz nebo MS Teams
-- nebo v Pull Request
+## Otázky a odpovědi na GitHub Issues
+- https://github.com/nvbach91/4IZ268-2020-2021-ZS/issues
+- Slouží jako fórum/FAQ s informacemi ohledně úkolů, semestrálek, organizačních věcí předmětu, apod. kde si můžete najít odpovědi na otázky, které již byly zodpovězeny - používejte vyhledávání, případně si zakládejte nový Issue (vlákno).
+- Pravidla:
+  - Jasně naformulovat otázky.
+  - Snažte se otázky formulovat konkrétně s příkladem. Nedávejte tam celou semestrálku.
+  - Lze použít např. https://jsfiddle.net/ nebo https://codepen.io/ pro sdílení kódu, nebo naformátovat přímo v textu Issue (zabalit do 3x zpětných apostrofů).
+  - V případě, že jste s odpovědí spokojeni, Issue uzavřete.
 
 ## Obsah předmětu + samostudium
 - stránky cvičení, které najdete v menu napravo (LAB01, LAB02, ...)
