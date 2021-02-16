@@ -11,11 +11,11 @@
 - https://4iz278.github.io
 - https://4iz278.github.io/prednasky
 - https://4iz278.github.io/cviceni
+- PHP Front to Back Series https://www.youtube.com/playlist?list=PLillGF-Rfqbap2IB6ZS4BBBcYPagAjpjn
+- PHP OOP Tutorial https://youtu.be/dQxuYRNbL_M
 - PHP Crashcourse video tutorial https://youtu.be/7TF00hJI78Y
 - PHP Crashcourse video tutorial https://youtu.be/OK_JCtrrv-c
 - PHP Tutorial for MAC users https://www.youtube.com/watch?v=1gYtq1-f1Yk
-- PHP Front to Back Series https://www.youtube.com/playlist?list=PLillGF-Rfqbap2IB6ZS4BBBcYPagAjpjn
-- PHP OOP Tutorial https://youtu.be/dQxuYRNbL_M
 - PHP PDO Tutorial https://www.youtube.com/watch?v=kEW6f7Pilc4
 
 ## Požadavky předmětu
