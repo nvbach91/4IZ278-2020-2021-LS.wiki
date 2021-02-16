@@ -7,11 +7,12 @@ abychom při vývoji nemuseli pokaždé změně v kódu mačkat F5, nastavíme s
 $reloader = new HotReloader(); 
 $reloader->init();
 ```
-2. Ve Vaších php zdrojácích vložte tento kód před končícím tagem `</body>` (podle toho, kde se nachází daný HotReloader skript)
+2. Ve Vaších php zdrojácích vložte následující kód před ukončovacím tagem `</body>` (odkaz na `hotreloader.php` soubor podle toho, kde se nachází)
 ```php
 <?php require '../hotreloader.php'; ?>
 ``` 
-3. Nezapomeňte tento kousek kódu odstranit před nahráváním na Git a eso.vse.cz
+3. Nezapomeňte tento kousek kódu odstranit před nahráváním na eso.vse.cz nebo vymažte obsah souboru `hotreloader.php` na serveru eso.vse.cz
+
 
 
 
