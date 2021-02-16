@@ -44,7 +44,7 @@
 - Základní požadavky semestrálky viz stránky předmětu: [http://4iz278.github.io/zakonceni/aplikace/](http://4iz278.github.io/zakonceni/aplikace/)
 - Základní technické a funkční požadavky:
   - Frontend: HTML5, CSS3, JavaScript
-  - Jazyk na backendu: PHP 7
+  - Jazyk na backendu: PHP 8
   - Databáze: MySQL
   - Backend v PHP musí být napsán s OOP přístupem, kde to dává smysl
   - Projekt lze koncipovat jako RESTful API + samostatný AJAX frontend
