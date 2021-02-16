@@ -9,11 +9,7 @@ $reloader->init();
 ```
 2. Ve Vaších php zdrojácích vložte tento kód před končícím tagem `</body>` (podle toho, kde se nachází daný HotReloader skript)
 ```php
-?php 
-    require '../hotreloader.php'; 
-    $reloader = new HotReloader();
-    $reloader->init();
-?>
+<?php require '../hotreloader.php'; ?>
 ``` 
 3. Nezapomeňte tento kousek kódu odstranit před nahráváním na Git a eso.vse.cz
 
