@@ -1,6 +1,6 @@
 # Info k semestrální práci
-- Semestrálky vypracujte vždy samostatně.
-- max 50 bodů
+- Semestrální práci vypracujte samostatně.
+- Maximální počet bodů: 50
 - Podrobný popis návrhu projektu (1-2 strany A4 v PDF, **včetně znázornění aplikační wireframe, architektury a konceptuálního návrhu - relačního schématu databáze**) pošlete do [Issues](https://github.com/nvbach91/4IZ278-2020-2021-LS/issues), název Issue `sp-xname`
   - **deadline pro zaslání návrhu je 2021-04-18** (deadline znamená, že pokud to nestihnete, rovnou dostanete známku nedostatečně)
 - Doporučená "komerčnější" témata:
