@@ -9,7 +9,7 @@
 - [eso.vse.cz](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/eso.vse.cz)
 - [How to Git the princess](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Git-the-princess)
 
-## Informace k semestrálkám
+## Informace k semestrální práci
 - [Project Assignment](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Project-Assignment)
 - [Assignment Status](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Project-Assignment-Status)
 
