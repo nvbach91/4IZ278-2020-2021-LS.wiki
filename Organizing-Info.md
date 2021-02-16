@@ -3,7 +3,7 @@
 - pátek 9:15 - 10:45 v NB413 nebo on-line
 
 ## Otázky a odpovědi na GitHub Issues
-- https://github.com/nvbach91/4IZ268-2020-2021-ZS/issues
+- https://github.com/nvbach91/4IZ278-2020-2021-LS/issues
 - Slouží jako fórum/FAQ s informacemi ohledně úkolů, semestrálek, organizačních věcí předmětu, apod. kde si můžete najít odpovědi na otázky, které již byly zodpovězeny - používejte vyhledávání, případně si zakládejte nový Issue (vlákno).
 - Pravidla:
   - Jasně naformulovat otázky.
