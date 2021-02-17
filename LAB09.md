@@ -1,4 +1,4 @@
-# 11.04.2019 Cvičení 09 - What one man can invent, another can discover.
+# Cvičení 09 - What one man can invent, another can discover.
 
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/08-uzivatele
