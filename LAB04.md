@@ -1,4 +1,4 @@
-# 07.03.2019 Cvičení 04 - File is the path to the dark site.
+# Cvičení 04 - File is the path to the dark site.
 
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/02-retezce-soubory
