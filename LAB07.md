@@ -1,4 +1,4 @@
-# 28.03.2019 Cvičení 07 - I am a brain, Watson. The rest of me is a mere appendix.
+# Cvičení 07 - I am a brain, Watson. The rest of me is a mere appendix.
 
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/06-databaze
