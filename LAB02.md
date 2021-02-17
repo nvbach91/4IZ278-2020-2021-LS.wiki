@@ -7,13 +7,15 @@
 ## Nejčastější chyby z CV01
 - nevalidní HTML - veškeré vygenerované HTML musí být validní dle https://validator.w3.org
 - neformátovaný kód - je velmi důležité dodržet konvence psaní kódu pro snadnou orientaci v kódu
+    - nainstalujte si VS Code Plugin PHP Intelephense a kód průběžně naformátujte
+    - https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client
 - psaní kódu v češtině je neakceptovatelné, vždy používejte anglické pojmy pro názvy proměnných
 
 ## Náplň cvičení
 - eso.vse.cz, viz [návod](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/eso.vse.cz)
 - rozchození XAMPP portable, viz [návod](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/VS-Code,-Git,-XAMPP-installation#instalace-xampp)
 - hot reload - automatický refresh po uložení zdrojovébo kódu, viz [návod](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Hot-reload)
-- PHP Sandbox https://www.runphponline.com/
+- PHP Sandbox https://www.tutorialspoint.com/execute_php_online.php, https://www.runphponline.com/
 - pole, pole polí
 - cykly
 - funkce
