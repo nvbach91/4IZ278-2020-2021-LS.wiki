@@ -1,4 +1,3 @@
-# Postup pro odevzdání práce pomocí Pull Requestu přes rozhraní GitHubu
 - Cílem je dostat vaše práce na master branch
 - V návodu se vyskytují placeholdery:
   - `USERNAME` nahraďte svým GitHub `username`
