@@ -17,12 +17,12 @@ Tento návod Vám pomůže s použitím Gitu během předmětu 4IZ278.
         - potom se Vám zde vytvoří adresář s názvem **`4IZ278-2020-2021-LS`**.
 5. **Otevřete si tento adresář ve VS Code**, 
     - tj. vyberete **File > Open Folder** a najdete si složku **`C:\xampp\htdocs\4IZ278-YYYY-YYYY-SS`**.
-    - otevřete si integrovaný příkazový řádek pro zadávání příkazů. (Pro VS Code je to pomocí kláves **Ctrl + `** - zpětný apostrof aka. gravis - to tlačítko je pod tlačítkem **Esc**).
+    - otevřete si integrovaný příkazový řádek pro zadávání příkazů. (Pro VS Code je to pomocí kláves **Ctrl + `** - zpětný apostrof aka. gravis - to tlačítko je pod tlačítkem **Esc** na anglické klávesnici).
 6. Vytvořte si **vlastní branch**, 
-    - tj. spustíte příkaz **`git checkout -b student-XNAME`** (nahraďte to **`XNAME`** svým **xname**
+    - tj. spustíte příkaz **`git checkout -b student-XNAME`** (nahraďte to **`XNAME`** svým **xname**)
 7. Zveřejníte tuto **branch** a přitom ji nastavíte jako **upstream** u sebe, 
-    - tj. spustíte příkaz **`git push --set-upstream origin student-XNAME`** (nahraďte to **`XNAME`** svým **xname**
-8. Ve složce **`www`** si vytvoříte svou vlastní složku, kterou nazvete svým XNAME, 
+    - tj. spustíte příkaz **`git push --set-upstream origin student-XNAME`** (nahraďte to **`XNAME`** svým **xname**)
+8. Ve složce **`www`** si vytvoříte svou vlastní složku, kterou nazvete svým **xname**, 
     - např. **`C:\Users\User\Projects\4IZ278-2020-2021-LS\www\XNAME\`**.
 9. Sem budete vkládat své soubory.
 
