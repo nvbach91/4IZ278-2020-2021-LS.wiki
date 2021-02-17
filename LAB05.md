@@ -1,4 +1,4 @@
-# 14.03.2019 Cvičení 05 - In Code We Thrust.
+# Cvičení 05 - In Code We Thrust.
 
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/04-objekty-II-validace
