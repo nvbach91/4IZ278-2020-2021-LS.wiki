@@ -6,6 +6,7 @@
 - https://git-scm.com/downloads
 - všude dát next/accept
 
+<!--
 ## Integrace Gitu ve VS Code
 1. Otevřete VS Code a klikněte na **File > Preferences > Settings**.
 1. Klikněte na tři tečky vpravo nahoře a vyberte **Open settings.json**.
@@ -17,6 +18,7 @@
     }
     ```
 1. Ve VS Code si otevřete integrovaný terminál pomocí **Ctrl + `**. Měl by Vám naskočit terminál s barevnými písmeny.
+-->
 
 ## Instalace XAMPP
 - https://www.apachefriends.org/download.html
