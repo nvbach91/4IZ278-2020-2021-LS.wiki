@@ -1,4 +1,4 @@
-# 02.05.2019 Cvičení 12 - Such pattern, much intel, wow!
+# Cvičení 12 - Such pattern, much intel, wow!
 
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/10-mvc
