@@ -1,4 +1,4 @@
-## Nastavení vývojového prostředí v PC učebnách VŠE
+## Nastavení vývojového prostředí v PC učebnách VŠE (pro vlastní PC viz dole)
 Tento návod Vám pomůže s nastavením vývojového prostředí VS Code, webový server XAMPP a Git v počítačových učebnách VŠE. **Použití Gitu je dobrovolné**.
 
 ### Instalace Gitu
