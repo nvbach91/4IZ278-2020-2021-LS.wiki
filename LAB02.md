@@ -24,7 +24,7 @@
 - asociativní pole (ekvivalent = JavaScript object)
 
 ## Bodovaná samostatná práce na cvičení
-- vytvořte složku `cv02` v adresáři `htdocs` (v XAMPP)
+- vytvořte složku `cv02`
 - připravte si tam výstup z prvního cvičení (vizitka). Pokud se vám nelibí to, co jste naprogramovali, nebo jste chyběli na prvním cvičení, můžete vycházet z tohoto kódu https://github.com/nvbach91/4IZ278-2020-2021-LS/tree/master/www/nguv03/cv01
 - vytvořte funkci, která spočítá věk z datumu narození na vstupu
 - místo jednoduchých proměnných namodelujte třídu `Person` s konstruktorem pro stejné proměnné ale bez konkrétních hodnot
@@ -36,12 +36,11 @@
 - použijte inline `foreach` + `endforeach` pro vygenerování vizitek pro všechny vytvořené osoby.
 - =====================================================
 - dále vhodně rozdělte program na více částí, a pak použijte příkazy `include` nebo `require`, kde to dává smysl
-  - část, kde definujete třídu `Person`
-  - část, kde definujete pomocné funkce
-  - část, která slouží jako header webu, tj. od `<!doctype html>` do začátku `<body>`
-  - část, která slouží jako footer webu, tj. od `<script></script></body>` do konce
-  - a hlavní proměnná část, kde instancujete osoby a vypisujete jejich informace do HTML
-
+    - část, kde definujete třídu `Person`
+    - část, kde definujete pomocné funkce
+    - část, která slouží jako header webu, tj. od `<!DOCTYPE html>` do začátku `<body>`
+    - část, která slouží jako footer webu, tj. od `<script></script></body>` do konce
+    - a hlavní proměnná část, kde instancujete osoby a vypisujete jejich informace do HTML
 - příklad řešení:
-  - https://eso.vse.cz/~nguv03/cv02/
+    - https://eso.vse.cz/~nguv03/cv02/
 - 1 bod dostanete až po nahrání programu na GitHub přes PullRequest a jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
