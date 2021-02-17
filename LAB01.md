@@ -50,3 +50,4 @@
 - Příklad řešení: 
   - https://eso.vse.cz/~nguv03/cv01/
   - https://github.com/nvbach91/4IZ278-2020-2021-LS/tree/master/www/nguv03/cv01
+- 1 bod dostanete až po nahrání programu na GitHub přes PullRequest a jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
