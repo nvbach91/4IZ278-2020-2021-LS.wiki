@@ -1,4 +1,4 @@
-# 04.04.2019 Cvičení 08 - There is nothing more deceptive than an obvious fact.
+# Cvičení 08 - There is nothing more deceptive than an obvious fact.
 
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/06-databaze
