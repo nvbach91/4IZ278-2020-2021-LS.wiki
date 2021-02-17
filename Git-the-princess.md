@@ -23,7 +23,7 @@ Tento návod Vám pomůže s použitím Gitu během předmětu 4IZ278.
 7. Zveřejníte tuto **branch** a přitom ji nastavíte jako **upstream** u sebe, 
     - tj. spustíte příkaz **`git push --set-upstream origin student-XNAME`** (nahraďte to **`XNAME`** svým **xname**)
 8. Ve složce **`www`** si vytvoříte svou vlastní složku, kterou nazvete svým **xname**, 
-    - např. **`C:\Users\User\Projects\4IZ278-2020-2021-LS\www\XNAME\`**.
+    - např. **`C:\xampp\htdocs\4IZ278-2020-2021-LS\www\nguv03\`**.
 9. Sem budete vkládat své soubory.
 
 
