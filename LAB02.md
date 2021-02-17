@@ -1,4 +1,4 @@
-# 21.02.2019 Cvičení 02 - Return of the Function
+# Cvičení 02 - Return of the Function
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/01-html-zaklady-php/
 - https://github.com/4iz278/cviceni/tree/master/02-retezce-soubory
