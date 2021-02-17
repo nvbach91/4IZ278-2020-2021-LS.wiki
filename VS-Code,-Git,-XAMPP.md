@@ -1,3 +1,29 @@
+## Instalace VS Code
+- https://code.visualstudio.com/download
+- všude dát next/accept
+
+## Instalace Git
+- https://git-scm.com/downloads
+- všude dát next/accept
+
+## Integrace Gitu ve VS Code
+1. Otevřete VS Code a klikněte na **File > Preferences > Settings**.
+1. Klikněte na tři tečky vpravo nahoře a vyberte **Open settings.json**.
+1. V pravé části vložte následující konfigurační kód a uložte. Tohle slouží k propojení Gitu ve VS Code.
+    ```js
+    {
+        "terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe",
+        "git.path": "C:\\Program Files\Git\\bin\\git.exe"
+    }
+    ```
+1. Ve VS Code si otevřete integrovaný terminál pomocí **Ctrl + `**. Měl by Vám naskočit terminál s barevnými písmeny.
+
+## Instalace XAMPP
+- https://www.apachefriends.org/download.html
+- všude dát next/accept
+
+
+<!--
 ## Nastavení vývojového prostředí v PC učebnách VŠE (pro vlastní PC viz dole)
 Tento návod Vám pomůže s nastavením vývojového prostředí VS Code, webový server XAMPP a Git v počítačových učebnách VŠE.
 
@@ -41,3 +67,6 @@ Tento návod Vám pomůže s nastavením vývojového prostředí VS Code, webov
 }
 ```
 3. Pokud používáte vlastní PC, stáhněte si instalačku XAMPP z [https://www.apachefriends.org/download.html](https://www.apachefriends.org/download.html).
+
+-->
+
