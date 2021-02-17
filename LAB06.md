@@ -1,4 +1,4 @@
-# 21.03.2019 Cvičení 06 - To a great mind, nothing is little
+# Cvičení 06 - To a great mind, nothing is little
 
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/05-sql
