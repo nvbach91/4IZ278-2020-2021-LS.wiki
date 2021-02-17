@@ -1,4 +1,4 @@
-# 28.02.2019 Cvičení 03 - With great power comes great responsibility
+# Cvičení 03 - With great power comes great responsibility
 
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/02-retezce-soubory
