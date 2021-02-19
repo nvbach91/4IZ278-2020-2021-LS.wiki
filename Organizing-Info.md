@@ -2,6 +2,12 @@
 - viz [https://insis.vse.cz/auth/lide/clovek.pl?id=115569](https://insis.vse.cz/auth/lide/clovek.pl?id=115569) 
 - pátek 9:15 - 10:45 v NB413 nebo on-line
 
+## Docházka
+- Evidence docházky přes QR kód na začátku cvičení, tam také uvidíte body ze cvičení a za semestrálky
+
+## Ukázkové kódy
+- Ukázkové kódy z hodiny najdete v záložce Code > `/www/nguv03/`
+
 ## Otázky a odpovědi na GitHub Issues
 - https://github.com/nvbach91/4IZ278-2020-2021-LS/issues
 - Slouží jako fórum/FAQ s informacemi ohledně úkolů, semestrálek, organizačních věcí předmětu, apod. kde si můžete najít odpovědi na otázky, které již byly zodpovězeny - používejte vyhledávání, případně si zakládejte nový Issue (vlákno).
