@@ -28,6 +28,7 @@
 - PHP Crashcourse video tutorial https://youtu.be/7TF00hJI78Y
 - PHP Crashcourse video tutorial https://youtu.be/OK_JCtrrv-c
 - PHP Tutorial for MAC users https://www.youtube.com/watch?v=1gYtq1-f1Yk
+- PHP Laravel Crashcourse https://www.youtube.com/watch?v=EU7PRmCpx-0&list=PLillGF-RfqbYhQsN5WMXy6VsDMKGadrJ-
 
 ## Požadavky předmětu
 - Hodnocení: max. 100 bodů, min. 60 bodů, standardní bodová škála
