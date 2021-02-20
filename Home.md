@@ -7,6 +7,7 @@
 - [VS Code, Git, XAMPP](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/VS-Code,-Git,-XAMPP)
 - [Hot reload](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Hot-reload)
 - [eso.vse.cz](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/eso.vse.cz)
+- [Nahrávání úkolů na GitHub](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
 - [How to Git the princess](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Git-the-princess)
 
 ## Informace k semestrální práci
