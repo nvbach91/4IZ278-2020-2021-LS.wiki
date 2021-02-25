@@ -27,9 +27,12 @@
 ## Bodovaná samostatná práce na cvičení
 - vytvořte složku `/www/XNAME/cv02`
 - připravte si tam výstup z prvního cvičení (vizitka). Pokud se vám nelibí to, co jste naprogramovali, nebo jste chyběli na prvním cvičení, můžete vycházet z https://github.com/nvbach91/4IZ278-2020-2021-LS/tree/master/www/nguv03/cv01
-- vytvořte funkci, která spočítá věk z datumu narození na vstupu
-- místo jednoduchých proměnných namodelujte třídu `Person` s konstruktorem pro stejné proměnné ale bez konkrétních hodnot
-- pro informace, které se skládají z více proměnných nebo se z něčeho odvozují, vytvořte metody, např. `getAddress()`, `getFullName()`
+- vytvořte pomocnou funkci, která spočítá věk z datumu narození
+- místo jednoduchých proměnných ze cv01 namodelujte třídu `Person` s konstruktorem pro stejné proměnné ale bez konkrétních hodnot - konkrétní hodnoty se specifikují až při vytváření konkrétních instancí
+- pro informace, které se skládají z více proměnných nebo se z něčeho odvozují, vytvořte metody, např. 
+  - `getAddress()`, 
+  - `getFullName()`, 
+  - `getAge()`
 - pro tuto třídu vytvořte jednu instanci s konkrétními hodnotami
 - ve vizitce, kde se informace vypisují, kód upravte tak, aby vycházely z vámi vytvořené instance
 - =====================================================
