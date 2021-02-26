@@ -73,3 +73,6 @@
 - Jako bonus si zkuste odeslat jednoduchou zprávu o úpěšnosti na e-mail z formuláře v případě, že prošla všemi validacemi.
 - S těmito údaji se dá dále pracovat, např. ukládat do databáze jako opravdová registrace, ale to si ukážeme příště.
 - Příklad řešení: https://eso.vse.cz/~nguv03/cv03/
+- 1 bod dostanete až po 
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~XNAME/cv02/
+  - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
