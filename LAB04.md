@@ -39,6 +39,9 @@ Možná stihneme
 ## Postup
 - Do složky `cv04` si připravte web s registračním formulářem z předchozího cvičení do souboru `registration.php`
 - Vytvořte prázdný textový soubor `users.db`, do kterého budete zapisovat údaje z registrace v podobě CSV s oddělovačem např. tabulátor. U tohoto souboru je potřeba přidat PHP právo na zápis (po nahráváni v WinSCP u tohoto souboru vyberte Properties a zaškrtněte `W` pro `Others`).
+
+![image](https://user-images.githubusercontent.com/20724910/110946260-f665a680-833e-11eb-9812-cbbb88e2847f.png)
+
 - V formuláři nechte pouze Jméno, E-mail a přidejte dvě pole Heslo a Potvrdit Heslo
 - Naimplementujte validaci těchto vstupů, případně vyhoďte nepotřebné validace z minulého cvičení
 - Naimplementujte funkci `fetchUsers()` pro načítání záznamů o uživateli ze souboru `users.db` do asociativního pole s e-maily jako klíče
