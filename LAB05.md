@@ -50,14 +50,14 @@ DELETE FROM Users WHERE Email = 'nathan@drake.net';
 ```
 
 ## Bodovaná samostatná práce na cvičení
-- Vytvořte strukturu tříd a rozhraní pro práci s databázovým souborem. Struktura bude umožňovat "fake" operace jako čtení, zápis, změna a odstranění záznamů.
+- Vytvořte strukturu tříd a rozhraní pro práci s databázovým souborem. Struktura bude umožňovat operace jako čtení, zápis, změna a odstranění záznamů z souborů (příště už budeme pracovat s databází).
 
 ## Postup
 - Vytvořte rozhraní `DatabaseOperations` s operacemi:
   - create (Create),
   - fetch (Read),
   - save (Update),
-  - delete (Delete), jejichž implementace bude spočívat ve vypisování hlášek o vykonaných operací, případně s předanými parametry.
+  - delete (Delete), jejichž implementace bude spočívat v skutečněm čtení, vytváření, modifikaci a mazání záznamů ze souboru a také vypisování hlášek o vykonaných operací, případně s předanými parametry.
 - Vytvořte abstraktní třídu `Database` implementující toto rozhraní 
   - s výchozími konfiguračním vlastnostmi:
     - cesta ke složce databázových souborů
@@ -71,6 +71,7 @@ DELETE FROM Users WHERE Email = 'nathan@drake.net';
   - pro práci produkty `ProductsDB`.
   - pro práci s objednávkami `OrdersDB`.
 - V neposlední řadě otestujte vaše implementace vytvářením instancí a voláním jejich metod.
+  - zavoláte třeba `create` a následně ověřte metodou `fetch`
 - ukázka řešení: https://eso.vse.cz/~nguv03/cv05/oop/15-oopdatabase.php
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~XNAME/cv02/
