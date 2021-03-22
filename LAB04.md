@@ -61,7 +61,7 @@ Možná stihneme
 - Na stránce `/admin/users.php` si znovu načtěte všechny uživatele v souboru `users.db` a pomocí cyklu je všechny vypište do HTML
 - ukázka řešení: https://eso.vse.cz/~nguv03/cv04/
 - 1 bod dostanete až po 
-  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~XNAME/cv02/
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv04/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
 
 
