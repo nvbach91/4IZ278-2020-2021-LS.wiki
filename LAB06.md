@@ -13,7 +13,8 @@
 - SQL dotazy pro e-shop
 
 ## Obrázek ze cvičení (ERD, notace Barker's)
-![conceptual model](https://user-images.githubusercontent.com/20724910/54817986-831d8280-4c98-11e9-9daa-fbe02e0d906a.png)
+![image](https://user-images.githubusercontent.com/20724910/112614229-4ce3e200-8e21-11eb-8790-126a37945887.png)
+
 
 ## Příklady dat
 
