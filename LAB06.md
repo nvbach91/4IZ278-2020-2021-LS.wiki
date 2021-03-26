@@ -21,7 +21,7 @@
 - Funguje s různými databázemi, MySQL, PostgreSQL, MS SQL, Oracle, ...
 - OOP přístup
 - Bezpečné & odolné vůči SQL injection díky prepared statement
-- Prepared statement - předkomplivané instrukce s parametry
+- Prepared statement - předkompilované instrukce, custom šablony s parametry
 - Obsahuje pomocné funkcionality pro usnadnění práce s databází
 - Přepoužitelnost
 - Snadné zacházení s chybami
@@ -107,5 +107,9 @@ SELECT * FROM products
   - Tabulka `categories` bude mít sloupce `id`, `number`, `name`.
   - Tabulka `slides` bude mít sloupce `id`, `img`, `title`.
 - Ukázkové řešení: https://eso.vse.cz/~nguv03/cv06/
+- 1 bod dostanete až po 
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv06/
+  - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
+
 
 ![img](https://scontent-prg1-1.xx.fbcdn.net/v/t1.0-9/55489178_1921591007944943_2708830191345467392_n.png?_nc_cat=102&_nc_eui2=AeFyBhcEkqZzV5p_hakVhb-5EwO19X3RQJim1nPnlYCbYhaq2syLN9WbA13q9LHM540VgvrRjlyg9dFRsQBG830WTKeZqxgOxtSTlzLwEl7Rgg&_nc_ht=scontent-prg1-1.xx&oh=abbc30bcb95f75eb3040430f3591d58d&oe=5D497475)
