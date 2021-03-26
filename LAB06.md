@@ -163,6 +163,7 @@ SELECT * FROM products;
 - Tento postup zopakujte pro zbylé dvě komponenty (kategorie a slidy)
   - Tabulka `categories` bude mít sloupce `category_id`, `number`, `name`.
   - Tabulka `slides` bude mít sloupce `slide_id`, `img`, `title`.
+- **POZOR!** před nahráváním na GitHub nezapomeňte odstranit přístupové údaje do databáze z konfiguračního souboru
 - Ukázkové řešení: https://eso.vse.cz/~nguv03/cv06/
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv06/
