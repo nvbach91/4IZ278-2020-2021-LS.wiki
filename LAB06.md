@@ -12,8 +12,63 @@
 - Návrh databáze pro e-shop
 - SQL dotazy pro e-shop
 
-## Obrázek ze cvičení
+## Obrázek ze cvičení (ERD, notace Barker's)
 ![conceptual model](https://user-images.githubusercontent.com/20724910/54817986-831d8280-4c98-11e9-9daa-fbe02e0d906a.png)
+
+## Příklady dat
+
+- products (1)
+
+| product_id | name | price | category_id |
+|-|-|-|-|
+| 11 | Tommy | 100.00 | 21 |
+| 12 | Kent | 80.00 | 22 |
+| 13 | Ataulfo | 110.00 | 22 |
+| 14 | Haden | 150.00 | 24 |
+| 15 | Keitt | 120.00 | 23 |
+| 16 | Francine | 80.00 | 24 |
+
+- categories (2)
+
+| category_id | name |
+|-|-|
+| 21 | Alphonso |
+| 22 | Chaunsa |
+| 23 | Langra |
+| 24 | Benishan |
+
+- orders (3)
+
+| order_id | date | discount | user_id |
+|-|-|-|-|
+| 31 | 2021-03-26 09:10:11 | 5 | 44 |
+| 32 | 2021-03-26 15:59:00 | 10 | 41 |
+| 33 | 2021-03-26 17:01:11 | 0 | 41 |
+| 34 | 2021-03-26 18:19:11 | 0 | 43 |
+| 35 | 2021-03-26 18:14:11 | 20 | 43 |
+| 36 | 2021-03-26 21:30:11 | 15 | 42 |
+
+- users (4)
+
+| user_id | privilege | name | email | phone | address |
+|-|-|-|-|-|-|
+| 41 | 2021-03-26 09:10:11 | Bruce Wayne | bw@outlook.com | 123456789 | Woodfield West |
+| 42 | 2021-03-26 15:59:00 | Clark Kent | ck@outlook.com | 987654321 | Rhosddu Road |
+| 43 | 2021-03-26 17:01:11 | Lana Lang | lang@outlook.com | 456789123 | Rutherford Poplars |
+| 44 | 2021-03-26 18:19:11 | Lex Luthor | lx@outlook.com | 654987321 | Cock & Dolphin Yard |
+| 45 | 2021-03-26 18:14:11 | Lois Lane | lois@outlook.com | 741258963 | Westcoombe Avenue |
+| 46 | 2021-03-26 21:30:11 | Arthur Curry | arthur@outlook.com | 951847623 | Miles Mews |
+
+- order_items (5)
+
+| order_item_id | quantity | price | product_id | order_id |
+|-|-|-|-|-|
+| 51 | 2 | 100.00 | 11 | 31 |
+| 52 | 3 | 110.00 | 13 | 31 |
+| 53 | 1 | 120.00 | 15 | 32 |
+| 54 | -1 | 100.00 | 11 | 33 |
+| 55 | 5 | 150.00 | 14 | 33 |
+| 56 | 10 | 120.00 | 15 | 33 |
 
 ## PDO - PHP Data Objects
 - PHP extension
@@ -89,27 +144,26 @@ $products = $productsDB->fetchAll();
 - Tuto komponentu zapíchněte zpátky do hlavní HTML stránky pomocí `require`.
 - Otevřete hlavní stránku a ověřte, že komponenta funguje správně.
 - Nyní v rámci této komponenty budeme dotazovat na data produktů z databáze.
-- Vytvořte tabulku `products` a do ní naimportujte všech 7 vytvořených produktů v kódu. U každého produktu evidujte 4 informace, tj. bude mít 4 sloupce:
-  - ID - `id` (primární klíč),
-  - Název - `name`,
-  - Cena - `price`,
-  - Obrázek - `img` (v podobě krátkých URL odkazujících na nějaký obrázek na internetu).
+- Vytvořte tabulku `products` a do ní naimportujte všech 7 zmíněných produktů. U každého produktu evidujte 4 informace, tj. bude mít 4 sloupce:
+  - ID - `product_id` (primární klíč, auto increment),
+  - Název - `name` (varchar 255),
+  - Cena - `price` (double),
+  - Obrázek - `img` (text - v podobě URL odkazující na nějaký obrázek na internetu).
 - Vyzkoušejte SQL dotaz `SELECT * FROM products;` v phpMyAdmin.
 - Naimplementujte třídu `ProductsDB` pro práci s touto tabulkou:
   - V konstruktoru vytvořte novou instanci PDO pro připojení k databázi.
   - Naimplementujte vlastní metodu `fetchAll()` pro načtení všech produktů, která pošle zmíněný SQL dotaz do databáze a vrátí pole všech produktů z tabulky.
 ```php
-SELECT * FROM products
+SELECT * FROM products;
 ```
-- Zavolejte tuto metodu a a výsledek volání uložte do pole produktů ve vaší komponentě.
+- Zavolejte tuto `fetchAll()` metodu a a výsledek volání uložte do proměnné ve vaší komponentě.
+- v této proměnné by mělo být pole se záznamy z vaší tabulky, záznamy vyrendrujte do HTML
 - ====================
 - Tento postup zopakujte pro zbylé dvě komponenty (kategorie a slidy)
-  - Tabulka `categories` bude mít sloupce `id`, `number`, `name`.
-  - Tabulka `slides` bude mít sloupce `id`, `img`, `title`.
+  - Tabulka `categories` bude mít sloupce `category_id`, `number`, `name`.
+  - Tabulka `slides` bude mít sloupce `slide_id`, `img`, `title`.
 - Ukázkové řešení: https://eso.vse.cz/~nguv03/cv06/
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv06/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
 
-
-![img](https://scontent-prg1-1.xx.fbcdn.net/v/t1.0-9/55489178_1921591007944943_2708830191345467392_n.png?_nc_cat=102&_nc_eui2=AeFyBhcEkqZzV5p_hakVhb-5EwO19X3RQJim1nPnlYCbYhaq2syLN9WbA13q9LHM540VgvrRjlyg9dFRsQBG830WTKeZqxgOxtSTlzLwEl7Rgg&_nc_ht=scontent-prg1-1.xx&oh=abbc30bcb95f75eb3040430f3591d58d&oe=5D497475)
