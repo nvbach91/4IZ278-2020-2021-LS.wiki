@@ -1,4 +1,4 @@
-# Cvičení 08 - There is nothing more deceptive than an obvious fact.
+# Cvičení 09 - There is nothing more deceptive than an obvious fact.
 
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/06-databaze
@@ -32,6 +32,6 @@
 
 
 ## That's all folks
-- Ukázkové řešení: https://eso.vse.cz/~nguv03/cv08/ - nemá rozlišení oprávnění ;)
+- Ukázkové řešení: https://eso.vse.cz/~nguv03/cv09/ - nemá rozlišení oprávnění ;)
 
 ![joke](http://2.bp.blogspot.com/-lPUHMvUOSvU/UrdAJaa6cCI/AAAAAAAAAUE/rZaz7axnl4Y/s1600/tech_support_security.jpg)
