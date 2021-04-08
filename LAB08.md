@@ -21,7 +21,7 @@ $statement = $pdo->query($sql);
 ## Bodovaná samostatná práce na cvičení
 - Vytvořte e-shop s následujícími funkcionalitami (zatím bez rozlišení role uživatele):
   - Uživatelská část
-    - Výpis zboží z databáze v počtu max. 10 na 1 stránce se stránkováním.
+    - Výpis zboží z databáze v počtu max. 5 na 1 stránce se stránkováním.
     - Přihlášení uživatele pomocí cookies.
     - Stránka profilu uživatele.
     - Uživatel může přidávat zboží do košíku a zobrazit obsah košíku.
