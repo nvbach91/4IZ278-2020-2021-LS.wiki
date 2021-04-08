@@ -1,4 +1,4 @@
-# Cvičení 07 - I am a brain, Watson. The rest of me is a mere appendix.
+# Cvičení 08 - I am a brain, Watson. The rest of me is a mere appendix.
 
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/06-databaze
@@ -6,7 +6,7 @@
 - https://github.com/4iz278/cviceni/tree/master/08-uzivatele
 
 ## Náplň cvičení
-- [SQL injection](https://github.com/nvbach91/4IZ278-2020-2021-LS/blob/master/www/nguv03/cv07/sql-injection.php), [příklady](https://www.w3schools.com/sql/sql_injection.asp)
+- [SQL injection](https://github.com/nvbach91/4IZ278-2020-2021-LS/blob/master/www/nguv03/cv08/sql-injection.php), [příklady](https://www.w3schools.com/sql/sql_injection.asp)
 ```php
 $minPrice = $_POST['minPrice'];
 // $minPrice = "0 OR 1 = 1; --";
@@ -47,7 +47,7 @@ $statement = $pdo->query($sql);
   - Stránkování funguje tak, že zjistíte celkový počet záznamů a celočíselně vydělíte počtem položek na jedné stránce. Výsledek dělení je počet stránek pro stránkování. Podle toho vygenerujete odkazy na tyto stránky. Např. počet položek je 56, tj. počet stránkování je 6 pokud máte 10 položek na jedné stránce.
   - Při zpracování stránek použijte parametr `offset`, který odpovídá pozici prvního zboží v celé databázi. Tuto hodnotu použijte pro skládání SQL dotazu. Použijte PDO prepared statement s pojmenovanými parametry.
 ```sql
--- http://localhost/cv07/index.php?offset=50
+-- http://localhost/cv08/index.php?offset=50
 SELECT * FROM goods ORDER BY id DESC LIMIT 10 OFFSET 50
 ```
 - Vytvořte stránku `login.php`, kde bude formulář pro přihlášení. Vstupní parametry zvalidujte a poté nasaďte cookie `name` s dobou vypršení 60 minut. Po přihlášení přesměrujte uživatele na hlavní stránku, kde již bude vidět, že je uživatel přihlášený (to zjistíte podle cookie `name`).
@@ -65,6 +65,6 @@ SELECT * FROM goods ORDER BY id DESC LIMIT 10 OFFSET 50
 - Vytvořte příslušné odkazy na tyto dvě stránky u jednotlivých produktů na hlavní stránce.
 
 ## That's all folks
-- Ukázkové řešení: https://eso.vse.cz/~nguv03/cv07/
+- Ukázkové řešení: https://eso.vse.cz/~nguv03/cv08/
 
 ![joke](http://blog.builtinnode.com/uploads/covers/9684C3D0-11C5-11E6-807F-99024887B159.jpg)
