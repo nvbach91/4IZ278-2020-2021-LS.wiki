@@ -15,17 +15,7 @@
 - [Assignment Status](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Project-Assignment-Status)
 
 ## Cvičení
-- [LAB01](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/LAB01)
-- [LAB02](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/LAB02)
-- [LAB03](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/LAB03)
-- [LAB04](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/LAB04)
-- [LAB05](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/LAB05)
-- [LAB06](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/LAB06)
-- [LAB07](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/LAB07)
-- [LAB08](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/LAB08)
-- [LAB09](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/LAB09)
-- [LAB12](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/LAB12)
-- [LAB13](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/LAB13)
+- viz menu vpravo
 
 ## Semestrální práce
 - zadání viz [Project assignment](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Project-Assignment) a [Project Assignment Status](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Project-Assignment-Status)
