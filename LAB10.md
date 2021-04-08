@@ -1,4 +1,4 @@
-# Cvičení 09 - What one man can invent, another can discover.
+# Cvičení 10 - What one man can invent, another can discover.
 
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/08-uzivatele
@@ -42,7 +42,7 @@ V případě, že systém spravuje více adminů, je potřeba vyřešit situaci,
 ### Nastavení na straně Facebooku + jak získat `app_id` a `app_secret`
 - Otevřete https://developers.facebook.com/ a tam si vytvořte novou aplikaci
 - Přidejte funkcionalitu (Product) Facebook login a přejděte do jeho nastavení
-- Do pole **Valid OAuth Redirect URIs** doplňte redirect URL do vaší aplikace. Musí to být cesta k `.php` skriptu, kde budete očekávat `code` v URL, pomocí kterého získáte `access_token`. Např. `https://eso.vse.cz/~nguv03/cv09/facebook/fb-login-callback.php`, `https://vcap.me/4IZ278-2020-2021-LS/www/nguv03/cv09/facebook/fb-login-callback.php`
+- Do pole **Valid OAuth Redirect URIs** doplňte redirect URL do vaší aplikace. Musí to být cesta k `.php` skriptu, kde budete očekávat `code` v URL, pomocí kterého získáte `access_token`. Např. `https://eso.vse.cz/~nguv03/cv10/facebook/fb-login-callback.php`, `https://vcap.me/4IZ278-2020-2021-LS/www/nguv03/cv10/facebook/fb-login-callback.php`
 - Přejděte do `Basic Settings` a tam doplňte do pole `App Domains` název domény, ze které budete tuto aplikaci volat, tedy `eso.vse.cz`. Pokud budete chtít vyzkoušet na localhostu, doplňte doménu `vcap.me`.
 - Dále vyberte kategorii, doplňte nějaký odkaz do `Privacy Policy URL`, a nahrajte ikonu do `App Icon` a poté zapněte aplikaci pomocí přepínače nahoře
 - Zde zjistěte hodnoty `app_id` a `app_secret`
@@ -56,7 +56,7 @@ V případě, že systém spravuje více adminů, je potřeba vyřešit situaci,
 
 ## That's all folks
 - Ukázkové řešení: 
-  - https://eso.vse.cz/~nguv03/cv09/
-  - https://eso.vse.cz/~nguv03/cv09/facebook/
+  - https://eso.vse.cz/~nguv03/cv10/
+  - https://eso.vse.cz/~nguv03/cv10/facebook/
 
 ![joke](https://i.imgflip.com/2y64s3.jpg)
