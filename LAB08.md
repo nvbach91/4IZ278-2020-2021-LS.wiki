@@ -11,7 +11,7 @@
 $minPrice = $_POST['minPrice'];
 // $minPrice = "0 OR 1 = 1; --";
 // $minPrice = "0; DROP TABLE products; --";
-$sql = "SELECT * FROM products WHERE price >= $minPrice LIMIT 10;";
+$sql = "SELECT * FROM products WHERE price >= $minPrice LIMIT 5;";
 $statement = $pdo->query($sql);
 ```
 - Stránkování
@@ -44,11 +44,11 @@ $statement = $pdo->query($sql);
 ```
 - V rámci `header.php` vytvořte navigační pruh, kde budou odkazy na Domovskou stránku, Košík, Profil, Login, Logout. Podle stavu přihlášení vhodně zobrazte tyto odkazy. Stav přihlášení zjistíte podle cookie `name` (viz dále)
 - Vytvořte soubor `index.php` kde budete vypisovat seznam zboží se stránkováním. Pro každé zboží použijte [Bootstrap komponentu Card](https://getbootstrap.com/docs/4.0/components/card/)
-  - Stránkování funguje tak, že zjistíte celkový počet záznamů a celočíselně vydělíte počtem položek na jedné stránce. Výsledek dělení je počet stránek pro stránkování. Podle toho vygenerujete odkazy na tyto stránky. Např. počet položek je 56, tj. počet stránkování je 6 pokud máte 10 položek na jedné stránce.
+  - Stránkování funguje tak, že zjistíte celkový počet záznamů a celočíselně vydělíte počtem položek na jedné stránce. Výsledek dělení je počet stránek pro stránkování. Podle toho vygenerujete odkazy na tyto stránky. Např. počet položek je 56, tj. počet stránkování je 6 pokud máte 5 položek na jedné stránce.
   - Při zpracování stránek použijte parametr `offset`, který odpovídá pozici prvního zboží v celé databázi. Tuto hodnotu použijte pro skládání SQL dotazu. Použijte PDO prepared statement s pojmenovanými parametry.
 ```sql
 -- http://localhost/cv08/index.php?offset=50
-SELECT * FROM goods ORDER BY id DESC LIMIT 10 OFFSET 50
+SELECT * FROM goods ORDER BY id DESC LIMIT 5 OFFSET 50
 ```
 - Vytvořte stránku `login.php`, kde bude formulář pro přihlášení. Vstupní parametry zvalidujte a poté nasaďte cookie `name` s dobou vypršení 60 minut. Po přihlášení přesměrujte uživatele na hlavní stránku, kde již bude vidět, že je uživatel přihlášený (to zjistíte podle cookie `name`).
 - Vytvořte soubor `logout.php`, kde zneplatníte cookie `name` tím, že jeho dobu vypršení nastavíte na současný moment. Poté přěsměrujte uživatele na hlavní stránku.
