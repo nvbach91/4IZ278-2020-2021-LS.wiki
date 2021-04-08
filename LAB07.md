@@ -58,10 +58,10 @@ SELECT * FROM goods ORDER BY id DESC LIMIT 10 OFFSET 50
 - V rámci každého zboží v košíku umístěte odkaz na soubor `remove-item.php` s parametrem `id` zboží.
 - Vytvořte soubor `remove-item.php`, kde odstraníte předanou hodnotu `id` z proměnné `$_SESSION` a přesměrujte uživatele zpět na stránku `cart.php`
 
-- Vytvořte soubor `create-item.php`, kde bude formulář na vytváření nového zboží. Po odeslání formuláře zpracujte vstupní data a uložte nový zbožní záznam do databáze pomocí SQL příkazu `INSERT`. Na hlavní stránce umístěte jeden odkaz na tuto stránku.
+- Vytvořte soubor `create-item.php`, kde bude formulář na vytváření nového zboží do katalogu. Po odeslání formuláře zpracujte vstupní data a uložte nový zbožní záznam do databáze pomocí SQL příkazu `INSERT`. Na hlavní stránce umístěte jeden odkaz na tuto stránku.
 
-- Vytvořte soubor `edit-item.php`, kde bude formulář na editace existujícího zboží. Zde si načtěte zboží podle `id` do formuláře. Po editaci a odeslání formuláře zpracujte vstupní data a uložte záznam do databáze pomocí SQL příkazu `UPDATE` a přesměrujte uživatele zpět na tuto stránku s hláškou o úspěšnosti editace.
-- Vytvořte soubor `delete-item.php`, kde budete odebírat zboží podle `id`. Použijte SQL příkaz `DELETE` a přesměrujte uživatele zpět na hlavní stránku.
+- Vytvořte soubor `edit-item.php`, kde bude formulář na editace existujícího zboží v katalogu. Zde si načtěte zboží podle `id` do formuláře. Po editaci a odeslání formuláře zpracujte vstupní data a uložte záznam do databáze pomocí SQL příkazu `UPDATE` a přesměrujte uživatele zpět na tuto stránku s hláškou o úspěšnosti editace.
+- Vytvořte soubor `delete-item.php`, kde budete odebírat zboží z katalogu podle `id`. Použijte SQL příkaz `DELETE` a přesměrujte uživatele zpět na hlavní stránku.
 - Vytvořte příslušné odkazy na tyto dvě stránky u jednotlivých produktů na hlavní stránce.
 
 ## That's all folks
