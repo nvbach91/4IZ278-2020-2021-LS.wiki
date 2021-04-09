@@ -147,3 +147,25 @@ ALTER TABLE `goods`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=31;
 COMMIT;
 ```
+
+```css
+        .goods {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .good {
+            width: 25%;
+        }
+        .img {
+            height: 100px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .price {
+            font-size: 32px;
+        }
+        .name {
+            font-weight: bold;
+        }
+```
