@@ -33,5 +33,8 @@
 
 ## That's all folks
 - Ukázkové řešení: https://eso.vse.cz/~nguv03/cv09/ - nemá rozlišení oprávnění ;)
+- 1 bod dostanete až po 
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv08/
+  - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
 
 ![joke](http://2.bp.blogspot.com/-lPUHMvUOSvU/UrdAJaa6cCI/AAAAAAAAAUE/rZaz7axnl4Y/s1600/tech_support_security.jpg)
