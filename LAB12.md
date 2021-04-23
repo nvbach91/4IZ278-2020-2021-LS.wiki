@@ -1,4 +1,4 @@
-# Cvičení 13 - It Ain't Over 'til It's Over
+# Cvičení 12 - It Ain't Over 'til It's Over
 
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/10-mvc
