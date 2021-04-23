@@ -58,8 +58,11 @@ V případě, že systém spravuje více adminů, je potřeba vyřešit situaci,
 - Ukázkové řešení: 
   - https://eso.vse.cz/~nguv03/cv10/
   - https://eso.vse.cz/~nguv03/cv10/facebook/
+
+## Domácí úkol z dnešního cvičení není
+- můžete si vypracovat úkoly které jste nestihli minule a odevzdat
 - 1 bod dostanete až po 
-  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv08/
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cvxx/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2020-2021-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
 
 ![joke](https://i.imgflip.com/2y64s3.jpg)
