@@ -10,7 +10,7 @@
 
 ## Postup
 - Vytvořte si složku `www`, v ní složku `XNAME` a v ní složku pro tuto práci, např. `cv01`, `cv02`, `sp` a kódy zde ukládejte
-    - takže budete mít např. tyto soubory: 
+    - takže pro první cvičení budete mít např. tyto soubory: 
         - `/www/XNAME/cv01/index.php`
         - `/www/XNAME/cv01/css/main.css`
 
