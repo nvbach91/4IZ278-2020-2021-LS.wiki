@@ -3,7 +3,7 @@
 - Maximální počet bodů: 50
 
 ## Podrobný popis návrhu projektu
-- 1-2 strany A4 v PDF nebo Markdown (přímo do textu Issue)
+- 2+ strany A4 v PDF nebo Markdown (přímo do textu Issue)
   - stručný popis aplikace
   - popis funkcionality
   - wireframe jednotlivých stránek, výčet stránek
@@ -13,7 +13,7 @@
     - technologie na front-endu
     - návrhový vzor na backendu
     - způsob komunikace mezi databází, serverem a klientem
-  - konceptuální návrh databáze - relační schéma databáze
+  - konceptuální návrh databáze - relační schéma databáze: logický + fyzický model databáze
 - pošlete do [Issues](https://github.com/nvbach91/4IZ278-2020-2021-LS/issues), název Issue `sp-xname`
 - **deadline pro zaslání návrhu je 2021-04-18**
   - deadline znamená, že pokud to nestihnete, rovnou dostanete známku nedostatečně
