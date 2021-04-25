@@ -9,7 +9,7 @@
 - K tomu je potřeba odpověď do vlákna https://github.com/nvbach91/4IZ278-2020-2021-LS/issues/1
 
 ## Postup
-- Vytvořte si složku `www`, v ní složku `XNAME` a v ní složku pro tuto práci, např. `cv01` a kódy zde ukládejte
+- Vytvořte si složku `www`, v ní složku `XNAME` a v ní složku pro tuto práci, např. `cv01`, `cv02`, `sp` a kódy zde ukládejte
     - takže budete mít např. tyto soubory: 
         - `/www/XNAME/cv01/index.php`
         - `/www/XNAME/cv01/css/main.css`
