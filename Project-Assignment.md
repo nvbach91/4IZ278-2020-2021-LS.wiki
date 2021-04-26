@@ -86,6 +86,7 @@
 - **Žádný jiný způsob odevzdání prací nebude akceptován**.
 
 ## Termín pro odevzdání pilotní verze SP na GitHub
+- termín do konce semestru, tj. poslední výukový týden
 - pilotní verze musí mít hovotou alespoň strukturu souborů a složek a nějaký zárodek kódu, např. připojení k DB, založená schémata databáze, OOP třídy pro práci s databází, homepage, ...
 - další verze/úpravy se nahrávají přímo do stávajícího Pull Requestu
 
