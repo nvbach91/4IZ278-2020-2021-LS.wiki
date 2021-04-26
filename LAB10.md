@@ -36,6 +36,38 @@ V případě, že systém spravuje více adminů, je potřeba vyřešit situaci,
   - pokud ale ten stejný uživatel editační stránku otevře znova, tak by to mělo projít - zde kontrolujeme zda id uživatele v databázi není shodný s id aktuálního uživatele v sessionu
   - pokud editace pokračuje, při ukládání zrušíme zámek nastavením těch dvou hodnot na NULL
 
+## Composer tutorial
+- Instalace 
+  - https://getcomposer.org/doc/00-intro.md#installation-windows
+  - https://getcomposer.org/doc/00-intro.md#installation-linux-unix-macos
+- Vytvořte složku a otevřete ji v příkazovém řádku
+- Zadejte `composer init` a vyplňte údaje pro projekt
+- Prohlídněte obsah souboru `composer.json`
+- Najděte n2jakou knihovnu např. `monolog` na portálu https://packagist.org/ a načtěte ji do projektu pomocí příkazu `composer require monolog/monolog`
+- Prohlídněte obsah souboru `composer.json`
+- Načtěte knihovnu monolog do php stránky použijte ji následovně
+
+```php
+<?php 
+// automaticke nacteni trid
+require __DIR__ . '/vendor/autoload.php';
+
+// nacteni namespace kvuli zkraceni nazvu trid pri pouziti
+use Monolog\Logger;
+use Monolog\Handler\StreamHandler;
+
+// vytvareni instance
+$log = new Logger('index.php');
+
+// nastaveni instance
+$log->pushHandler(new StreamHandler('warning.log', Logger::WARNING));
+
+// pouziti instance
+$log->warning('warning');
+
+?>
+```
+
 ## Facebook OAuth návod
 ![image](https://user-images.githubusercontent.com/20724910/55872556-959b2580-5b8d-11e9-92fc-df711d4e5fd9.png)
 
