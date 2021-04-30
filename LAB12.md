@@ -175,7 +175,7 @@ $.post({
 ```
 
 ## CRUD aplikace REST API
-- použijeme Postman jako REST klient
+- použijeme [Postman](https://www.postman.com/) jako REST testovací klient
 - principy
   - `Create - POST`
   - `Read   - GET`
