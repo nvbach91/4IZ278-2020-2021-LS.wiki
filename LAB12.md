@@ -185,37 +185,38 @@ $.post({
 ```php
 <?php
     header("Content-Type: application/json;charset=utf-8");
+    $usersDB = new UsersDB();
 ```
 - **Read**
 ```php
 <?php
-    //$_SERVER['REQUEST_METHOD'] == 'GET';
-    $data = $users->fetchAll();
+    //if $_SERVER['REQUEST_METHOD'] == 'GET';
+    $data = $usersDB->fetchAll();
     echo json_encode($data);
 ```
 - **Create**
 ```php
 <?php
-    //$_SERVER['REQUEST_METHOD'] == 'POST';
+    //if $_SERVER['REQUEST_METHOD'] == 'POST';
     $newUser = ['name' => $_POST['name'], 'age' => $_POST['age']];
-    $id = $users->create($newUser);
-    echo json_encode(['success' => true, 'id' -> $id]);
+    $id = $usersDB->create($newUser);
+    echo json_encode(['success' => true, 'id' => $id]);
 ```
 - **Update**
 ```php
 <?php
-    //$_SERVER['REQUEST_METHOD'] == 'PUT';
+    //if $_SERVER['REQUEST_METHOD'] == 'PUT';
     parse_str(file_get_contents("php://input"), $put_vars);
     $user = ['name' => $put_vars['name'], 'age' => $put_vars['age']];
-    $data = $users->update($put_vars['id'], $user);
+    $data = $usersDB->update($put_vars['id'], $user);
     echo json_encode(['success' => true]);
 ```
 - **Delete**
 ```php
 <?php
-    //$_SERVER['REQUEST_METHOD'] == 'DELETE';
+    //if $_SERVER['REQUEST_METHOD'] == 'DELETE';
     parse_str(file_get_contents("php://input"), $delete_vars);
-    $data = $users->delete($delete_vars['id']);
+    $data = $usersDB->delete($delete_vars['id']);
     echo json_encode(['success' => true]);
 ```
 
