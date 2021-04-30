@@ -102,6 +102,17 @@ URL: https://example.com/users/profile/1
             // include '../../footer';
 ```
 
+## Návod k rozchození laravel projektu
+- Nainstalujte si laravel framework (v8.5) pomocí composer, vytvořte nový laravel projekt a spusťte ho
+```bash
+$> mkdir cv11
+$> cd cv11
+$> composer create-project laravel/laravel my-project
+$> cd my-project
+$> php artisan serve
+``` 
+- nastavte připojení k lokální databázi `test` a načtěte všechny záznamy z tabulky `users` a vzrenderujte je na stránku v blade.
+
 ## Týmová práce na cvičení
 - Studenti se rozdělí do 3 skupin - Model, View, Controller - a vytvoří webovou aplikaci v PHP pro NeoNASA
   - Aplikace bude umět zobrazovat seznam vesmírných stanic (space station - SS) a galaxií (GX)
@@ -111,11 +122,8 @@ URL: https://example.com/users/profile/1
   - Pro každou SS evidujte název, vesmírný 3D GPS a obrázek
   - Pro každou GX evidujte název, velikost a obrázek
 - Jeden student bude mít speciální roli Project Manager a bude mít za úkol koordinovat týmy, zkompletovat kód od všech skupin, rozchodit aplikaci na eso.vse.cz a dodat zdrojové kódy na GitHub
-- Práce bude hodnocena 3 body pro všechny účastníky
+- Práce bude hodnocena 2 body pro všechny účastníky
 - Práci odevzdejte do začátku příštího cvičení
-
-## Návod
-- Nainstalujte si laravel framework pomocí composer a vytvořte nový projekt
 - Pracujte ve svých složkách
   - /models/
   - /resources/views/
