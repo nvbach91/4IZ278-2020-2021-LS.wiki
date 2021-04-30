@@ -14,7 +14,7 @@
 - HTTP metody, CRUD, REST API
 
 ## .htaccess
-- soubor pro konfiguraci Apache serveru, případně i PHP
+- soubor pro lokalni konfiguraci Apache serveru, případně i PHP
 - konfigurace platí pro aktuální adresář a všechy pod adresáře
 - příklady: [příklad](https://github.com/nvbach91/4IZ278-2020-2021-LS/tree/master/www/nguv03/cv12/htaccess1), [příklad](https://github.com/nvbach91/4IZ278-2020-2021-LS/tree/master/www/nguv03/cv12/htaccess2)
 ```apache
