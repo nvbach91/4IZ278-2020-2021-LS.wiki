@@ -62,7 +62,7 @@
 - Získává data z Model, vloží je do View v podobě proměnných
 - Lze poslat stránku bez jakýchkoliv proměnných (statická stránka)
 
-## Pseudocode
+## "Pseudocode"
 ```php
 URL: https://example.com/users/profile/1
 
