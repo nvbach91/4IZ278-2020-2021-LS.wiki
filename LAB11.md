@@ -103,7 +103,7 @@ URL: https://example.com/users/profile/1
 ```
 
 ## Návod k rozchození laravel projektu
-- Nainstalujte si laravel framework (v8.5) pomocí composer, vytvořte nový laravel projekt a spusťte ho
+- Nainstalujte si laravel framework pomocí composer, vytvořte nový laravel projekt a spusťte ho
 ```bash
 $> mkdir cv11
 $> cd cv11
@@ -111,7 +111,7 @@ $> composer create-project laravel/laravel my-project
 $> cd my-project
 $> php artisan serve
 ``` 
-- nastavte připojení k lokální databázi `test` a načtěte všechny záznamy z tabulky `users` a vzrenderujte je na stránku v blade.
+- nastavte připojení k lokální databázi `test` (v souboru `.env`) a načtěte všechny záznamy z tabulky `users` a vzrenderujte je na stránku v blade.
 
 ## Týmová práce na cvičení
 - Studenti se rozdělí do 3 skupin - Model, View, Controller - a vytvoří webovou aplikaci v PHP pro NeoNASA
