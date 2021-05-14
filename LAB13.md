@@ -12,6 +12,7 @@
 - SMTP servery
 - strukturované datové formáty
 - HTTP metody, CRUD, REST API
+- reminder: pilotní pull request SP
 
 ## .htaccess
 - soubor pro lokalni konfiguraci Apache serveru, případně i PHP
